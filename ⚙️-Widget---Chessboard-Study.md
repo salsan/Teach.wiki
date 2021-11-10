@@ -3,7 +3,7 @@ Click with mouse right button on it, and choiche "Proprieties", replace URL, wit
 
 ![immagine](https://user-images.githubusercontent.com/111319/141154429-7ed10bc1-5320-4b18-b8da-d541b7dd3ffd.png)
 
-[1] Replace URL, with URL of your study
+[1] Replace URL, with URL of your study, if you don't have one go to https://lichess.org/study
 
 ![immagine](https://user-images.githubusercontent.com/111319/141155049-dff80d7f-6b6d-4f6b-ac57-128249c42d8a.png)
 
