@@ -19,3 +19,5 @@ Teach is a basic scenes theme for [OBS Studio](https://obsproject.com/)  for tea
 * [Slide](https://github.com/salsan/Teach/wiki/%E2%9A%99%EF%B8%8F-Widget----Slide)
 * [Monitor PC](https://github.com/salsan/Teach/wiki/%E2%9A%99%EF%B8%8F-Widget---Display)
 * [Edit intro](https://github.com/salsan/Teach/wiki/%E2%9A%99%EF%B8%8F-Widget---Intro)
+
+⚠️ Devices and Images are optimized for 16:9
