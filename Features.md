@@ -12,7 +12,7 @@
 
 ### 🪛 Required Config
 - [⚙️ Widget -  Camera Speaker [1]](https://github.com/salsan/Teach/wiki/%E2%9A%99%EF%B8%8F-Widget----Camera-Speaker)
-- ⚙️ Widget - Display  [2]
+- [⚙️ Widget - Display  [2]](https://github.com/salsan/Teach/wiki/%E2%9A%99%EF%B8%8F-Widget---Display)
 
 
 ## 📰 Slide - Webcam and Slide
@@ -21,7 +21,7 @@
 
 ### 🪛 Required Config
 - [⚙️ Widget -  Camera Speaker [1]](https://github.com/salsan/Teach/wiki/%E2%9A%99%EF%B8%8F-Widget----Camera-Speaker)
-- ⚙️ Widget -  Slide  [2]
+- [⚙️ Widget -  Slide  [2]](https://github.com/salsan/Teach/wiki/%E2%9A%99%EF%B8%8F-Widget----Slide#slide)
 
 ## 📹 Webcam
 
@@ -36,4 +36,4 @@
 ![immagine](https://user-images.githubusercontent.com/111319/141145827-2f42d94c-0944-4d52-8794-c147c252e583.png)
 
 ### 🪛 Required Config
-- ⚙️ Widget - Intro [1]
+- [⚙️ Widget - Intro [1]](https://github.com/salsan/Teach/wiki/%E2%9A%99%EF%B8%8F-Widget---Intro)
