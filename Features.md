@@ -4,7 +4,7 @@
 
 ### 🪛 Required Config
 - ⚙️ Widget -  Camera Speaker [1]
-- ⚙️ Widget -  Chessboard Study  [2]
+- [⚙️ Widget -  Chessboard Study  [2]](https://github.com/salsan/Teach/wiki/%E2%9A%99%EF%B8%8F-Widget---Chessboard-Study)
 
 ## 🖥️ Display - Webcam and Computer Monitor.
 
