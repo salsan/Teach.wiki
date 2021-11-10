@@ -6,7 +6,7 @@ Teach is a basic scenes theme for [OBS Studio](https://obsproject.com/)  for tea
 - [Lichess Account](https://lichess.org/)
 - Microsoft Windows (I tested only with Windows 10 )
 
-# Features
+# [Features](https://github.com/salsan/Teach/wiki/Features)
 * [⭕ Main - Webcam and Chessboard](https://github.com/salsan/Teach/wiki/Features#-main---webcam-and-chessboard)
 * [🖥️ Display - Webcam and Computer Monitor ](https://github.com/salsan/Teach/wiki/Features#%EF%B8%8F-display---webcam-and-computer-monitor)
 * [📰 Slide- Webcam and Slide](https://github.com/salsan/Teach/wiki/Features#-slide---webcam-and-slide)
